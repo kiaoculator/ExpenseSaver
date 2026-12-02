@@ -161,7 +161,7 @@ function renderSummary(recurring) {
     stat('Spent', moneyShort(spent), change || h('span', { class: 'stat-note' }, `${monthTx.length} purchases`)),
     stat(left >= 0 ? 'Budget left' : 'Over budget', moneyShort(Math.abs(left)), h('span', { class: 'stat-note' }, `of ${moneyShort(budgetTotal)}`)),
     stat('Daily average', moneyShort(daysElapsed ? spent / daysElapsed : 0), h('span', { class: 'stat-note' }, isCurrent ? `over ${daysElapsed} day${daysElapsed === 1 ? '' : 's'}` : 'for the month')),
-    stat('Biggest purchase', biggest ? moneyShort(biggest.amount) : '—', h('span', { class: 'stat-note' }, biggest ? biggest.merchant : 'Nothing yet')),
+    stat('Biggest expense', biggest ? moneyShort(biggest.amount) : '—', h('span', { class: 'stat-note' }, biggest ? biggest.merchant : 'Nothing yet')),
   );
 }
 
